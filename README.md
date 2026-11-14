@@ -4,6 +4,6 @@ how to run:
 sudo apt install -y git
 git clone https://github.com/Chrisjdotcom/Debian-12-Script.git
 cd cp-debian12
-chmod +x harden.sh
-sudo ./harden.sh
-rub these commands one by one
+chmod +x Script.sh
+sudo ./Script.sh
+Run these commands one by one
