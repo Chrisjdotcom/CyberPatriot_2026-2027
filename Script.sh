@@ -3,7 +3,7 @@
 function wait () {
   echo "Did you do the README and the forensic question? (y/n)"
   read -r user_input
-  if [ "$user_input" == 'y']
+  if [ "$user_input" == 'y' ]
   then
     echo "continuing..."
   else
@@ -292,7 +292,7 @@ should search_for_prohibited_files
 should change_passwords"
 	echo "The script is over; please type (y) to exit"
 	read -r user_input
-	if [ "$user_input" == 'y']
+	if [ "$user_input" == 'y' ]
 		exit
 	else 
 		exit
