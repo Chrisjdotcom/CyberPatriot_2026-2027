@@ -297,3 +297,11 @@ should change_passwords"
 	else 
 		exit
 }
+
+awk -F: '$3 >= 1000 && $3 != 65534 {print $1}' /etc/passwd | while read user; do
+    if groups "$user" | grep -qw "sudo"; then
+        echo "$user : Admin"
+    else
+        echo "$user : Standard User"
+    fi
+done
