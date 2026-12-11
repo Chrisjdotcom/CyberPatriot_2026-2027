@@ -1,9 +1,10 @@
 # Debian-12-Script
-READ THROUGH THE CHECKLISTS AND README BEFORE TOUCHING AND USING THE SCRIPTS!!
-THEY CONTAIN INSTRUCTIONS ON HOW TO RUN THE SCRIPT AND THE PREREQUISITES!!
+|READ THROUGH THE CHECKLISTS AND README BEFORE TOUCHING AND USING THE SCRIPTS!!|
+|THEY CONTAIN INSTRUCTIONS ON HOW TO RUN THE SCRIPT AND THE PREREQUISITES!!|
 Scripts to run on Debian 12, Windows 11, Mint 21, and Windows Server 22
 Both Linux Debian 12 and Mint 21 will run the same script
 Both Windows 11 and Server 22 will run the same script
+There is also a Windows 11 checklist attached, although the link is not located here.
 
 | OS | CyberPatriot 19 (2026-27)| Checklist |
 |---|---|---|
