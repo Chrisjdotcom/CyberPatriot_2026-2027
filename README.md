@@ -7,10 +7,9 @@ Both Windows 11 and Server 22 will run the same script
 
 | OS | CyberPatriot 19 (2026-27)| Checklist |
 |---|---|---|
-| Windows 11 | [docs/checklists/windows-10-11.md](docs/checklists/windows-10-11.md) |
-| Windows Server 22  | [docs/checklists/windows-server.md](docs/checklists/windows-server.md) |
-| Linux Mint 21 | [docs/checklists/linux-mint.md](docs/checklists/linux-mint.md) |
-| Debian 12 | [docs/checklists/debian.md](docs/checklists/debian.md) |
+| Windows Server 22  | [docs/checklists/windows-server.md](checklists/Windows_Server22.md) |
+| Linux Mint 21 | [docs/checklists/linux-mint.md](checklists/Linux_Mint21.md) |
+| Debian 12 | [docs/checklists/debian.md](checklists/Debian12.md) |
 
 ### Scripts
 | Script | Works on |
