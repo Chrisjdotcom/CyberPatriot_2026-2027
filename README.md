@@ -1,23 +1,19 @@
 # Debian-12-Script
-Basic script for Debian 12 CyberPatriot competition. This will run through basic commands through terminal.
-how to run:
-sudo apt install -y git
-git clone https://github.com/Chrisjdotcom/Debian-12-Script.git
-cd cp-debian12
-chmod +x Script.sh
-sudo ./Script.sh
-Run these commands one by one
+READ THROUGH THE CHECKLISTS AND README BEFORE TOUCHING AND USING THE SCRIPTS!!
+THEY CONTAIN INSTRUCTIONS ON HOW TO RUN THE SCRIPT AND THE PREREQUISITES!!
+Scripts to run on Debian 12, Windows 11, Mint 21, and Windows Server 22
+Both Linux Debian 12 and Mint 21 will run the same script
+Both Windows 11 and Server 22 will run the same script
 
-| OS | CyberPatriot 19 (2026-27) rounds | Checklist |
+| OS | CyberPatriot 19 (2026-27)| Checklist |
 |---|---|---|
-| Windows 11 / 10 | Round 1, Round 2 | [docs/checklists/windows-10-11.md](docs/checklists/windows-10-11.md) |
-| Windows Server 2022 / 2019 / 2016 | Round 2, State, Semifinals | [docs/checklists/windows-server.md](docs/checklists/windows-server.md) |
-| Linux Mint 21 | Round 1, State, Semifinals | [docs/checklists/linux-mint.md](docs/checklists/linux-mint.md) |
-| Debian 12 | Round 2, State, Semifinals | [docs/checklists/debian.md](docs/checklists/debian.md) |
+| Windows 11 | [docs/checklists/windows-10-11.md](docs/checklists/windows-10-11.md) |
+| Windows Server 22  | [docs/checklists/windows-server.md](docs/checklists/windows-server.md) |
+| Linux Mint 21 | [docs/checklists/linux-mint.md](docs/checklists/linux-mint.md) |
+| Debian 12 | [docs/checklists/debian.md](docs/checklists/debian.md) |
 
 ### Scripts
 | Script | Works on |
 |---|---|
-| [`scripts/linux/harden.sh`](scripts/linux/harden.sh) | Linux Mint 20–22, Debian 11–12, Ubuntu 20.04–24.04 |
-| [`scripts/windows/Harden.ps1`](scripts/windows/Harden.ps1) | Windows 10/11, Windows Server 2016–2022 (Domain Controller aware) |
-| [`scripts/freebsd/harden.sh`](scripts/freebsd/harden.sh) | FreeBSD 13–14 |
+| [`scripts/linux/harden.sh`](scripts/linux/harden.sh) | Linux Mint 21, Debian 12,  |
+| [`scripts/windows/Harden.ps1`](scripts/windows/Harden.ps1) | Windows 11, Windows Server 22 (Domain Controller aware) |
