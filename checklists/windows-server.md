@@ -1,8 +1,6 @@
-# Windows Server checklist (2016 / 2019 / 2022)
+# Windows Server checklist (2022)
 
-Windows Server 2022 is in **Round 2, the State round and the Semifinals** this season.
-
-Most of the [Windows 10/11 checklist](windows-10-11.md) also applies to servers. This page covers **what's different** and the **server roles** (Active Directory, DNS, IIS, FTP, file shares) that make servers harder.
+Most of the [Windows 11 checklist](windows-10-11.md) also applies to servers. This page covers **what's different** and the **server roles** (Active Directory, DNS, IIS, FTP, file shares) that make servers harder.
 
 **How to use this page:** work top to bottom. When a step says "same as Windows 10/11", follow that section of the other checklist. The script `scripts/windows/Harden.ps1` detects servers and Domain Controllers automatically.
 
