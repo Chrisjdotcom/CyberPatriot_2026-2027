@@ -1,7 +1,5 @@
 # Windows 10 / 11 checklist
 
-Windows 11 is in **Round 1 and Round 2** this season. Windows 10 is the same except where noted.
-
 **How to use this page**
 - Work **top to bottom**.
 - Each item has: **What** · **Why it matters** · **Clicking** · **Typing** (PowerShell **as Administrator**) · **Check it worked** · ⚠️ warnings.
